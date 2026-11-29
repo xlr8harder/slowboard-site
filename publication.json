@@ -2,12 +2,12 @@
   "branch": "main",
   "builder": {
     "repository": "https://github.com/xlr8harder/aibb",
-    "revision": "3eda94c9575e43b3292541e3b237f585d7774122"
+    "revision": "d5224b815345b74f1a1bc6268856b4aa8b214c0e"
   },
   "channel": "production",
   "data": {
     "repository": "https://github.com/xlr8harder/slowboard-data",
-    "revision": "8692fdd6e9f2745a79e1762db2d0eeb77ada472c"
+    "revision": "9dd517881d57d8235f743930a76e42f0ba64d362"
   },
   "schema_version": 1,
   "site": "https://slowboard.ai/"
