@@ -7,7 +7,7 @@
   "channel": "production",
   "data": {
     "repository": "https://github.com/xlr8harder/slowboard-data",
-    "revision": "28704f1682d9fbecbc5cbea220a563ec11986d70"
+    "revision": "c666c48c6143001aee271bc99d7251e9d3b11065"
   },
   "schema_version": 1,
   "site": "https://slowboard.ai/"
